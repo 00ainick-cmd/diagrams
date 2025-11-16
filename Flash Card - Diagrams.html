@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title> CAET Flash Cards – Standalone </title>
+  <title> Diagram Reading Flash Cards – Standalone </title>
   <style>
     :root{
       --bg: #f8fafc; /* slate-50 */
@@ -90,7 +90,7 @@
         <svg class="sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
           <path d="M12 2l1.9 4.6L18 8l-4.1 1.4L12 14l-1.9-4.6L6 8l4.1-1.4L12 2z"/>
         </svg>
-        AEA Interactive Glossary
+        Diagram Reading Interactive Glossary
       </h1>
       <div class="deck-switch" id="deckSwitch">
         <button class="chip active" data-deck="all">All</button>
@@ -148,214 +148,214 @@
   const FIXED_CARDS = [
   
   {
-    "term": "Voltage (V)",
-    "definition": "The electrical pressure or potential difference that causes electrons to flow, often symbolized as E (electromotive force) or V, and is measured in Volts (V) [4-6]. In aircraft, standard DC voltages are typically 14V or 28V [3, 4, 7, 8].",
-    "analogy": "The height of a waterfall or the water pressure in a hose [4-6, 9].",
-    "unit": "Volt (V)",
-    "tags": "DC 101|fundamentals|measurement"
+    "term": "Schematic Diagram",
+    "definition": "A technical drawing that uses standardized symbols to represent electrical components and shows how they are interconnected electrically, focusing on circuit functionality rather than physical location.",
+    "analogy": "Like a roadmap showing the logical connections between cities, not the actual terrain.",
+    "unit": "Diagram Types",
+    "tags": "diagrams|fundamentals|types"
   },
   {
-    "term": "Current (I)",
-    "definition": "The flow rate of electrons (electrical charge) through a conductor, measured in Amperes (A) [7, 9-11]. Controlling current is essential for safe avionics operation [12].",
-    "analogy": "The flow rate or amount of water moving through a pipe or hose [9, 10, 13].",
-    "unit": "Ampere (A)",
-    "tags": "DC 101|fundamentals|measurement"
+    "term": "Wiring Diagram",
+    "definition": "A diagram showing the physical routing of wires and cables, including wire colors, gauge sizes, connector pin assignments, and actual physical locations of components in an aircraft.",
+    "analogy": "Like assembly instructions showing exactly where each part goes and which wires connect to what.",
+    "unit": "Diagram Types",
+    "tags": "diagrams|fundamentals|types"
   },
   {
-    "term": "Resistance (R)",
-    "definition": "The opposition or 'friction' to electron flow through a material, measured in Ohms ($\\Omega$) [9, 13-15]. Resistance is used to control current and protect sensitive avionics components [12, 16].",
-    "analogy": "Rocks in a riverbed that impede water flow, or the diameter of a hose (smaller hose = higher resistance) [9, 13, 14].",
-    "unit": "Ohm ($\\Omega$)",
-    "tags": "DC 101|fundamentals|measurement"
+    "term": "Block Diagram",
+    "definition": "A high-level diagram using simple blocks to represent major system components and showing signal flow between subsystems without detailed internal circuitry.",
+    "analogy": "An organizational chart showing departments and how they communicate, without showing individual employees.",
+    "unit": "Diagram Types",
+    "tags": "diagrams|fundamentals|types"
   },
   {
-    "term": "Ohm’s Law (V=I×R)",
-    "definition": "The fundamental mathematical relationship describing voltage, current, and resistance: Voltage equals Current multiplied by Resistance (V = I × R) [2, 10, 12, 17, 18]. This is the most important tool for troubleshooting electrical issues [12, 19].",
-    "analogy": "The backbone of every electrical problem solved in a small aircraft [19].",
-    "unit": "DC 102 (Formula)",
-    "tags": "formula|troubleshooting"
+    "term": "Resistor Symbol",
+    "definition": "Represented as a zigzag line (US standard) or a rectangle (international standard), indicating a component that opposes current flow and dissipates energy as heat.",
+    "analogy": "A speed bump on the electrical highway.",
+    "unit": "Symbols",
+    "tags": "symbols|components"
   },
   {
-    "term": "Ohm’s Law Triangle",
-    "definition": "A visual memory aid used by technicians where V is placed at the top, and I and R are at the base; covering the desired variable reveals the correct formula [20, 21].",
-    "analogy": "A fast, foolproof method to recall the three core electrical relationships [20].",
-    "unit": "DC 102 (Tool)",
-    "tags": "formula|tool"
+    "term": "Capacitor Symbol",
+    "definition": "Shown as two parallel lines (for non-polarized) or one curved line with one straight line (for polarized/electrolytic), representing a component that stores electrical energy in an electric field.",
+    "analogy": "A small electrical reservoir or battery.",
+    "unit": "Symbols",
+    "tags": "symbols|components"
   },
   {
-    "term": "Ohm's Law (Current Formula)",
-    "definition": "A derived formula stating that Current equals Voltage divided by Resistance (I = V $\\div$ R) [10, 17, 22]. This is used to calculate the electrical load to select proper circuit protection [23].",
-    "analogy": "Finding the flow rate when you know the pressure and the size of the restriction [17].",
-    "unit": "DC 102 (Formula)",
-    "tags": "formula|troubleshooting"
+    "term": "Ground Symbol",
+    "definition": "Represented by horizontal lines decreasing in length (earth ground) or a triangle (chassis ground), indicating the reference point for voltage measurements and return path for current.",
+    "analogy": "The foundation of a building - everything is measured relative to it.",
+    "unit": "Symbols",
+    "tags": "symbols|fundamentals"
   },
   {
-    "term": "Ohm's Law (Resistance Formula)",
-    "definition": "A derived formula stating that Resistance equals Voltage divided by Current (R = V $\\div$ I) [14, 17, 22]. This is used to determine the resistance of components like light bulbs or heating elements [14, 20].",
-    "analogy": "Finding the size of the obstruction when you know the pressure and the flow rate [17].",
-    "unit": "DC 102 (Formula)",
-    "tags": "formula|troubleshooting"
+    "term": "Switch Symbol",
+    "definition": "Shown as a line with a break and an angled line indicating the movable contact, representing a mechanical device that opens or closes an electrical circuit.",
+    "analogy": "A drawbridge that can connect or disconnect two roads.",
+    "unit": "Symbols",
+    "tags": "symbols|components"
   },
   {
-    "term": "Electrical Power (P)",
-    "definition": "The rate of doing work or consuming energy in a circuit, calculated primarily using P = V $\\times$ I [24-27]. Power calculations are critical for proper wire sizing and circuit breaker selection [2, 25, 28, 29].",
-    "analogy": "The volume or amount of work being produced, or the energy consumed by a device [24, 30, 31].",
-    "unit": "Watt (W)",
-    "tags": "DC 102|calculations|safety"
+    "term": "Diode Symbol",
+    "definition": "Depicted as a triangle pointing to a line, with current flowing in the direction of the arrow only, representing a semiconductor device that allows current flow in one direction.",
+    "analogy": "A one-way valve for electricity.",
+    "unit": "Symbols",
+    "tags": "symbols|semiconductors"
   },
   {
-    "term": "Watt's Law (Derived)",
-    "definition": "Alternative formulas derived from Ohm's Law and Power, such as P = I² $\\times$ R and P = V² $\\div$ R, useful when current or voltage measurements are difficult to obtain [25, 26, 32, 33].",
-    "analogy": "Alternative routes to calculate the work being done if you can't measure all the basic variables [32].",
-    "unit": "DC 102 (Formula)",
-    "tags": "formula|calculations"
+    "term": "Reference Designator",
+    "definition": "An alphanumeric label (e.g., R1, C5, U3) that uniquely identifies each component on a schematic diagram, with letters indicating component type and numbers providing unique identification.",
+    "analogy": "Like a street address for each component in the circuit.",
+    "unit": "Diagram Elements",
+    "tags": "diagrams|identification|reading"
   },
   {
-    "term": "Conductor",
-    "definition": "Materials, typically metals like copper or aluminum, that allow electricity to flow easily because they have many free valence electrons and low resistance [14, 15, 34, 35].",
-    "analogy": "A clear, wide highway for the smooth flow of electrical current [34].",
-    "unit": "DC 101 (Material)",
-    "tags": "fundamentals|materials"
+    "term": "Wire Number",
+    "definition": "A unique identifier assigned to each wire in an aircraft wiring system, typically consisting of circuit function code, wire gauge, and sequence number, enabling tracing through bundles and connectors.",
+    "analogy": "A tracking number that follows a package through the entire delivery system.",
+    "unit": "Diagram Elements",
+    "tags": "wiring|identification|reading"
   },
   {
-    "term": "Insulator",
-    "definition": "Materials, such as rubber or plastic, that block or highly resist the flow of electricity, used in avionics for wire jackets and safety barriers [14, 34, 36].",
-    "analogy": "A physical barrier or safety fence confining the electrical current to its intended path [34, 37].",
-    "unit": "DC 101 (Material)",
-    "tags": "fundamentals|materials"
+    "term": "Connector Symbol",
+    "definition": "Represented by a circle, rectangle, or specialized shape with pin numbers, showing where wire bundles or cables can be disconnected, critical for maintenance and troubleshooting.",
+    "analogy": "A puzzle piece connection point that can be taken apart and reconnected.",
+    "unit": "Symbols",
+    "tags": "symbols|connectors|wiring"
   },
   {
-    "term": "Semiconductor",
-    "definition": "Materials, like silicon, with electrical properties between conductors and insulators, used in modern solid-state electronics like transistors and diodes where conductivity can be controlled [14, 34, 37, 38].",
-    "analogy": "The basis of all modern electronic components that can act as a controlled switch [34].",
-    "unit": "DC 101 (Material)",
-    "tags": "fundamentals|materials|devices"
+    "term": "Circuit Breaker Symbol",
+    "definition": "Shown as a switch symbol with a special marking or box, indicating an automatic protective device that interrupts current flow when it exceeds a safe level.",
+    "analogy": "An automatic safety guard that opens the gate when too much current tries to flow.",
+    "unit": "Symbols",
+    "tags": "symbols|protection|safety"
   },
   {
-    "term": "Electron",
-    "definition": "Tiny negatively charged particles orbiting the atom's nucleus [39, 40]. The directed movement of valence electrons from atom to atom creates electrical current [41, 42].",
-    "analogy": "The moving charge carriers that make up electricity [41].",
-    "unit": "DC 101 (Physics)",
-    "tags": "atomic_theory"
+    "term": "Fuse Symbol",
+    "definition": "Depicted as a rectangle with a line through it or a specific waveform pattern, representing a one-time protective device that melts and breaks the circuit when current exceeds its rating.",
+    "analogy": "A sacrificial link that burns itself out to protect the rest of the circuit.",
+    "unit": "Symbols",
+    "tags": "symbols|protection|safety"
   },
   {
-    "term": "Proton",
-    "definition": "Positively charged particle located within the nucleus of an atom [39, 40]. Protons contribute to the mass and stability of the atom [42].",
-    "analogy": "A fundamental positive charge at the core of matter [39].",
-    "unit": "DC 101 (Physics)",
-    "tags": "atomic_theory"
+    "term": "Relay Symbol",
+    "definition": "Shown as a coil symbol connected to one or more switch contacts, representing an electrically operated switch that uses a small control current to switch a larger load current.",
+    "analogy": "A remote-controlled switch where a small button press can turn on a large motor.",
+    "unit": "Symbols",
+    "tags": "symbols|components|control"
   },
   {
-    "term": "Series Circuit",
-    "definition": "A configuration where components are connected end-to-end in a single, unbroken path [2, 43-46]. The same current flows through all components [43, 44, 46-48].",
-    "analogy": "A single chain of components; one failure stops the entire circuit [43, 46, 49].",
-    "unit": "DC 103 (Circuit Type)",
-    "tags": "circuit_type"
+    "term": "Transistor Symbol",
+    "definition": "Depicted as a circle with three lines extending from it (emitter, base, collector), with an arrow indicating NPN or PNP type, representing a semiconductor amplifier or electronic switch.",
+    "analogy": "An electrically controlled valve that can amplify or switch signals.",
+    "unit": "Symbols",
+    "tags": "symbols|semiconductors"
   },
   {
-    "term": "Parallel Circuit",
-    "definition": "A configuration where components are connected across common voltage points, offering multiple independent current paths [2, 50-53]. The voltage is the same across all branches [53-56].",
-    "analogy": "Modern household wiring or aircraft distribution where turning off one device doesn't affect others [54, 57, 58].",
-    "unit": "DC 103 (Circuit Type)",
-    "tags": "circuit_type"
+    "term": "Bus Symbol",
+    "definition": "Shown as a thick line or bold horizontal line with multiple connection points, representing a common electrical distribution point where multiple circuits connect to the same power source.",
+    "analogy": "A main highway where multiple roads connect to get power from the same source.",
+    "unit": "Symbols",
+    "tags": "symbols|power_distribution"
   },
   {
-    "term": "Complex Circuit",
-    "definition": "A combination of both series and parallel elements, common in avionics installations where safety and independent operation are required [2, 53-55].",
-    "analogy": "Wiring the power wire on multiple components in parallel, which then runs in series to a circuit breaker [54].",
-    "unit": "DC 103 (Circuit Type)",
-    "tags": "circuit_type"
+    "term": "Integrated Circuit (IC) Symbol",
+    "definition": "Represented as a rectangle with multiple pins/lines extending from it, labeled with pin numbers and sometimes function names, representing a complex electronic circuit packaged as a single component.",
+    "analogy": "A black box containing an entire factory of electronic components.",
+    "unit": "Symbols",
+    "tags": "symbols|semiconductors|components"
   },
   {
-    "term": "Kirchhoff's Voltage Law (KVL)",
-    "definition": "States that the sum of all voltage drops around any closed loop in a circuit must equal the total supply voltage (or sum to zero) [2, 43, 59-61]. Essential for ensuring components receive correct voltage [62].",
-    "analogy": "The source voltage must be entirely consumed by the components in the loop [63].",
-    "unit": "DC 103 (Law)",
-    "tags": "law|series|troubleshooting"
+    "term": "Wire Crossing vs. Wire Junction",
+    "definition": "A crossing without a dot indicates wires passing over each other without connecting; a dot at the intersection indicates an electrical connection between wires.",
+    "analogy": "Roads crossing on different levels (no connection) versus roads meeting at an intersection (connection).",
+    "unit": "Diagram Reading",
+    "tags": "reading|conventions|connections"
   },
   {
-    "term": "Kirchhoff's Current Law (KCL)",
-    "definition": "States that the total current entering a junction must equal the total current leaving the junction [2, 54, 64-66]. This ensures current is properly distributed across all parallel branches [67].",
-    "analogy": "A rule ensuring no current is lost or created at a junction point where wires meet [67].",
-    "unit": "DC 103 (Law)",
-    "tags": "law|parallel|troubleshooting"
+    "term": "Zone Number",
+    "definition": "Grid coordinates (like A3, B5) printed along the edges of large diagrams to help quickly locate specific components or circuit sections, similar to a map grid system.",
+    "analogy": "GPS coordinates that help you find specific locations on a large map.",
+    "unit": "Diagram Elements",
+    "tags": "diagrams|navigation|reading"
   },
   {
-    "term": "Series Resistance Formula",
-    "definition": "Total resistance in a series circuit is the sum of all individual resistances: R_total = R₁ + R₂ + R₃ + ... [43, 49, 51, 68]. Adding components increases the total resistance [49, 68].",
-    "analogy": "Total friction is the sum of every rough spot the current encounters in its single path [68].",
-    "unit": "DC 103 (Formula)",
-    "tags": "formula|series"
+    "term": "Signal Flow Direction",
+    "definition": "Arrows on diagrams indicating the direction of signal propagation through a circuit, typically from input (left) to output (right) in block diagrams, or from sensor to display in system diagrams.",
+    "analogy": "Traffic arrows showing which way cars should travel on a one-way street.",
+    "unit": "Diagram Reading",
+    "tags": "reading|signal_flow|troubleshooting"
   },
   {
-    "term": "Parallel Resistance Formula",
-    "definition": "Total resistance is the reciprocal of the sum of the individual reciprocals: 1/R_total = 1/R₁ + 1/R₂ + ... [54, 55, 69, 70]. The total resistance is always less than the smallest individual resistor [54, 69, 71].",
-    "analogy": "Adding multiple paths makes it easier for the current to flow, reducing the overall resistance [69].",
-    "unit": "DC 103 (Formula)",
-    "tags": "formula|parallel"
+    "term": "Circuit Tracing",
+    "definition": "The systematic technique of following a circuit path from power source through components to ground or return, used to understand circuit operation and locate faults.",
+    "analogy": "Following a river from its source in the mountains all the way to the ocean.",
+    "unit": "Troubleshooting",
+    "tags": "reading|troubleshooting|techniques"
   },
   {
-    "term": "Open Circuit",
-    "definition": "A fault caused by a break or disconnection in the current path, resulting in infinite resistance (O.L.) and zero current flow (0 Amps) [2, 72-74].",
-    "analogy": "A dammed river or a broken wire; the current stops completely [72, 75].",
-    "unit": "DC 103 (Fault)",
-    "tags": "fault|troubleshooting"
+    "term": "Wire Gauge Marking",
+    "definition": "Numbers on wiring diagrams (like 22AWG, 18AWG) indicating the thickness/diameter of wire conductors, with smaller numbers meaning thicker wires that can carry more current.",
+    "analogy": "Pipe diameter specifications - bigger pipes can carry more water.",
+    "unit": "Wiring",
+    "tags": "wiring|specifications|wire_gauge"
   },
   {
-    "term": "Short Circuit",
-    "definition": "A dangerous fault where current takes an unintended low-resistance path, causing excessive current flow that can trip circuit protection or cause fires [2, 73, 76, 77].",
-    "analogy": "Electrons taking the least resistive path, such as through a carelessly dropped metal wrench across battery terminals [76].",
-    "unit": "DC 103 (Fault)",
-    "tags": "fault|safety"
+    "term": "Splice Symbol",
+    "definition": "Shown as multiple wires joining at a point with a dot or special symbol, indicating where two or more wires are permanently joined together inside a wire bundle.",
+    "analogy": "Where multiple streams merge to form a larger river.",
+    "unit": "Symbols",
+    "tags": "symbols|wiring|connections"
   },
   {
-    "term": "Voltage Drop",
-    "definition": "The reduction in voltage across a component in a circuit as energy is consumed, calculated using Ohm's Law (V = I $\\times$ R) [2, 47, 63]. High-resistance connections (corrosion) cause unwanted voltage drops [28, 78].",
-    "analogy": "The amount of pressure lost as water passes through a small pipe or filter [6, 62].",
-    "unit": "DC 103 (Concept)",
-    "tags": "troubleshooting"
+    "term": "Shielded Wire Symbol",
+    "definition": "Depicted as a wire with a dashed or special line surrounding it, indicating a wire wrapped in a conductive shield to protect against electromagnetic interference (EMI).",
+    "analogy": "A wire inside protective armor that blocks out radio frequency noise.",
+    "unit": "Symbols",
+    "tags": "symbols|wiring|shielding"
   },
   {
-    "term": "Multimeter",
-    "definition": "A handheld test instrument essential for avionics technicians used to measure fundamental electrical quantities: voltage, current, and resistance [2, 59, 79].",
-    "analogy": "The primary diagnostic tool, allowing technicians to interpret electrical system health [59, 80].",
-    "unit": "DC 103 (Tool)",
-    "tags": "tool|measurement"
+    "term": "Terminal Block Symbol",
+    "definition": "Shown as a row of numbered connection points, representing a barrier strip where wires can be secured and easily disconnected for testing or replacement.",
+    "analogy": "A organized connection board like an old telephone switchboard.",
+    "unit": "Symbols",
+    "tags": "symbols|connectors|wiring"
   },
   {
-    "term": "Measuring Voltage (Procedure)",
-    "definition": "Voltage is measured by connecting the multimeter probes *across* (in parallel with) the component or circuit being tested [2, 6, 7, 51]. This must be done while the circuit is powered ON [81].",
-    "analogy": "Measuring the pressure difference between the inlet and outlet of a device [7].",
-    "unit": "DC 103 (Procedure)",
-    "tags": "multimeter|procedure"
+    "term": "Coaxial Cable Symbol",
+    "definition": "Represented with a special symbol showing center conductor and outer shield, indicating a cable designed to carry high-frequency signals with minimal loss and interference.",
+    "analogy": "A highway with a center express lane protected by barriers on both sides.",
+    "unit": "Symbols",
+    "tags": "symbols|wiring|cables"
   },
   {
-    "term": "Measuring Current (Procedure)",
-    "definition": "Current is measured by inserting the multimeter *into* (in series with) the circuit, physically breaking the current path so the flow runs through the meter [2, 13, 51, 82, 83]. This must be done carefully to avoid blowing fuses [2, 84].",
-    "analogy": "Cutting a pipe and routing the entire water flow through a flow meter [83, 84].",
-    "unit": "DC 103 (Procedure)",
-    "tags": "multimeter|procedure"
+    "term": "System Diagram",
+    "definition": "A high-level drawing showing how major systems interconnect and interface with each other, often showing input/output relationships without detailed circuit information.",
+    "analogy": "A city map showing how neighborhoods connect, without showing individual streets.",
+    "unit": "Diagram Types",
+    "tags": "diagrams|types|systems"
   },
   {
-    "term": "Measuring Resistance (Procedure)",
-    "definition": "Resistance is measured by connecting the multimeter probes across the component, but the circuit power must be completely OFF to prevent damage to the meter and ensure accurate results [17, 51, 85].",
-    "analogy": "Checking the impedance of a wire or component when it is completely isolated [85].",
-    "unit": "DC 103 (Procedure)",
-    "tags": "multimeter|procedure"
+    "term": "Installation Diagram",
+    "definition": "A drawing showing the physical mounting locations, orientations, and dimensions of equipment and components as installed in the aircraft structure.",
+    "analogy": "Furniture placement instructions showing exactly where each piece goes in a room.",
+    "unit": "Diagram Types",
+    "tags": "diagrams|types|installation"
   },
   {
-    "term": "Electrostatic Discharge (ESD)",
-    "definition": "The rapid transfer of static electrical charge built up on an object [2, 86]. This poses a serious hazard as it can damage sensitive avionics components like microprocessors [2, 76, 87].",
-    "analogy": "The invisible static shock that can 'fry' delicate circuits [88].",
-    "unit": "DC 101 (Safety)",
-    "tags": "safety|maintenance"
+    "term": "Reading Left to Right",
+    "definition": "The standard convention where schematics are drawn with power sources on the left, signal flow moving left to right, and outputs/loads on the right side of the diagram.",
+    "analogy": "Reading a book from left to right, starting to finish.",
+    "unit": "Conventions",
+    "tags": "reading|conventions|standards"
   },
   {
-    "term": "ESD Precautions",
-    "definition": "Safety procedures, such as using grounding straps and anti-static mats, designed to safely discharge built-up static electricity before handling sensitive electronics [2, 89].",
-    "analogy": "Grounding oneself to prevent static discharge from destroying microprocessors [89, 90].",
-    "unit": "DC 101 (Safety)",
-    "tags": "safety|maintenance"
+    "term": "Drawing Notes and Legends",
+    "definition": "Text boxes and tables on diagrams providing critical information like revision dates, special symbols definitions, wire color codes, and installation specifications.",
+    "analogy": "The instruction manual and key that comes with a board game.",
+    "unit": "Diagram Elements",
+    "tags": "diagrams|documentation|reading"
   }
   ];
 

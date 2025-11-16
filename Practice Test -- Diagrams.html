@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ACE HANGAR ACCESS - Practice Test</title>
+<title>DIAGRAM TRAINING - Practice Test</title>
 <style>
 /* === GLOBAL STYLES === */
 :root {
@@ -858,7 +858,7 @@ body {
 <!-- Topbar -->
 <header class="topbar">
   <div class="brand">
-    <h1 id="brandTitle">ACE HANGAR ACCESS</h1>
+    <h1 id="brandTitle">DIAGRAM TRAINING CENTER</h1>
   </div>
   <div class="user-info">
     Welcome, <span id="userName">TECHNICIAN</span> • <span>TRAINING MODE</span>
@@ -955,7 +955,7 @@ function q(prompt, answer, tags) {
 // Your test questions
 // Your test questions
 const CATEGORIES = [
-  { id:'ohms_law', name:'Ohm\'s Law (V=IR)', icon:'⚡', iconColor:'#ffff00',
+  { id:'diagram_types', name:'Diagram Types & Symbols', icon:'📐', iconColor:'#ffff00',
     items:[
       q('What is the formula for Ohm\'s Law?', 'Voltage (V) = Current (I) * Resistance (R)', ['Ohm\'s Law', 'Formula']),
       q('What unit is Voltage (V) measured in?', 'Volts (V)', ['Ohm\'s Law', 'Units']),
@@ -968,7 +968,7 @@ const CATEGORIES = [
       q('According to Ohm\'s law, what happens to current if resistance in a 28V circuit becomes very low (a short)?', 'Current becomes very high, which should trip a circuit breaker.', ['Ohm\'s Law', 'Faults']),
       q('What is an "open circuit" in terms of resistance?', 'A path with infinite or extremely high resistance (R = ∞).', ['Ohm\'s Law', 'Faults'])
     ]},
-  { id:'watts_law', name:'Watt\'s Law (P=IV) & Power', icon:'🔥', iconColor:'#ff6347',
+  { id:'reading_techniques', name:'Reading & Tracing Techniques', icon:'🔍', iconColor:'#ff6347',
     items:[
       q('What is the formula for electrical Power (Watt\'s Law)?', 'Power (P) = Voltage (V) * Current (I)', ['Watt\'s Law', 'Formula']),
       q('What unit is electrical Power (P) measured in?', 'Watts (W)', ['Watt\'s Law', 'Units']),
@@ -981,7 +981,7 @@ const CATEGORIES = [
       q('A 10-Amp circuit breaker is used in a 28V system. What is the maximum power the circuit can handle?', '280 Watts (P = V*I = 28V * 10A)', ['Watt\'s Law', 'Calculation', 'Safety']),
       q('Why do resistors have a "wattage" rating?', 'It specifies the maximum amount of heat (power) they can safely dissipate before being damaged.', ['Watt\'s Law', 'Components'])
     ]},
-  { id:'multimeter', name:'Using a Multimeter (DMM)', icon:'📟', iconColor:'#00ced1',
+  { id:'wiring_diagrams', name:'Wiring Diagrams & Wire Numbers', icon:'🔌', iconColor:'#00ced1',
     items:[
       q('What is the most critical safety step before measuring resistance?', 'Ensure all electrical power is removed from the circuit or component.', ['Multimeter', 'Safety']),
       q('How must a multimeter be connected to measure voltage?', 'In parallel (across) the component or power source.', ['Multimeter', 'Voltage']),
@@ -994,7 +994,7 @@ const CATEGORIES = [
       q('What meter setting is used to check for a short to ground?', 'Continuity or Resistance, checking from the wire/pin to the aircraft airframe (ground).', ['Multimeter', 'Troubleshooting']),
       q('What does "Auto-ranging" mean on a multimeter?', 'The meter automatically selects the correct measurement range (e.g., V, mV, kΩ) for the best accuracy.', ['Multimeter', 'Features'])
     ]},
-  { id:'series_circuits', name:'Series Circuits', icon:'⛓️', iconColor:'#32cd32',
+  { id:'schematic_symbols', name:'Schematic Symbols', icon:'⚙️', iconColor:'#32cd32',
     items:[
       q('What is the rule for total resistance (R_T) in a series circuit?', 'Total resistance is the sum of all individual resistances (R_T = R1 + R2 + R3...).', ['Series', 'Formula']),
       q('What is the rule for current (I) in a series circuit?', 'Current is the same through all components in the circuit.', ['Series', 'Principles']),
@@ -1007,7 +1007,7 @@ const CATEGORIES = [
       q('What is a "voltage divider"?', 'A series circuit used to produce a lower voltage at the junction between components.', ['Series', 'Components']),
       q('What happens to total resistance in a series circuit if you add another resistor?', 'Total resistance increases.', ['Series', 'Principles'])
     ]},
-  { id:'parallel_circuits', name:'Parallel Circuits', icon:'📊', iconColor:'#ffa500',
+  { id:'reference_designators', name:'Reference Designators & Connectors', icon:'🏷️', iconColor:'#ffa500',
     items:[
       q('What is the rule for voltage in a parallel circuit?', 'Voltage is the same across all components (branches) in the circuit.', ['Parallel', 'Principles']),
       q('What is the rule for total current (I_T) in a parallel circuit?', 'Total current is the sum of the currents in all the individual branches (I_T = I1 + I2 + ...).', ['Parallel', 'Formula', 'KCL']),
@@ -1020,7 +1020,7 @@ const CATEGORIES = [
       q('Why are most aircraft components (lights, LRUs) wired in parallel?', 'So that if one component fails (opens), the others continue to receive power.', ['Parallel', 'Application']),
       q('Three 30Ω resistors are in parallel. What is the total resistance?', '10 Ohms (For equal resistors, R_T = R / N = 30Ω / 3)', ['Parallel', 'Calculation'])
     ]},
-  { id:'kirchhoff_faults', name:'Kirchhoff\'s Laws & Fault Diagnosis', icon:'🔎', iconColor:'#b22222',
+  { id:'diagram_conventions', name:'Diagram Conventions & Standards', icon:'📏', iconColor:'#b22222',
     items:[
       q('What does Kirchhoff\'s Voltage Law (KVL) state?', 'The sum of all voltage drops around any closed loop must equal the source voltage.', ['Kirchhoff\'s Laws', 'KVL', 'Formula']),
       q('What does Kirchhoff\'s Current Law (KCL) state?', 'The total current entering a junction or node must equal the total current leaving it.', ['Kirchhoff\'s Laws', 'KCL', 'Formula']),

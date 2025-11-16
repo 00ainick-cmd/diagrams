@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Jeopardy — Player vs AI</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Diagram Reading Jeopardy — Player vs AI</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
@@ -422,7 +422,7 @@
 
 <div class="wrap">
   <div class="top">
-    <div class="badge">Electrical Systems Jeopardy — Player vs AI</div>
+    <div class="badge">Diagram Reading Jeopardy — Player vs AI</div>
     <div class="meta">
       <span class="round-indicator" id="roundIndicator">ROUND 1: JEOPARDY</span>
       <span>Tiles left: <span class="kpi" id="qLeft">15</span></span>
@@ -575,17 +575,17 @@
 const QUESTION_BANK = {
   // ==================== ROUND 1: JEOPARDY ====================
 
-  "DC Concepts": [
+  "Diagram Types": [
     {
-      id: "dc-001",
+      id: "diag-001",
       difficulty: 1,
       pointValue: 100,
       timeLimit: 10,
-      question: "This is the unit of measurement for electrical 'pressure' or potential difference.",
-      answers: ["Amperes (Amps)", "Ohms (Ω)", "Volts (V)", "Watts (W)"],
+      question: "This type of diagram uses standardized symbols to show how components are electrically connected.",
+      answers: ["Wiring Diagram", "Block Diagram", "Schematic Diagram", "Installation Diagram"],
       correctIndex: 2,
-      explanation: "Voltage (Volts) is the electrical pressure that causes current to flow.",
-      reference: "Fundamentals of DC"
+      explanation: "A Schematic Diagram uses standardized symbols to represent electrical components and their connections.",
+      reference: "Diagram Fundamentals"
     },
     {
       id: "dc-002",
@@ -633,7 +633,7 @@ const QUESTION_BANK = {
     }
   ],
 
-  "Ohm's Law": [
+  "Symbol Recognition": [
     {
       id: "ohm-001",
       difficulty: 1,
@@ -691,7 +691,7 @@ const QUESTION_BANK = {
     }
   ],
 
-  "The Power Law": [
+  "Reading Techniques": [
     {
       id: "pwr-001",
       difficulty: 1,
@@ -751,7 +751,7 @@ const QUESTION_BANK = {
 
   // ==================== ROUND 2: DOUBLE JEOPARDY ====================
 
-  "Series Circuits": [
+  "Wiring Diagrams": [
     {
       id: "ser-201",
       difficulty: 2,
@@ -809,7 +809,7 @@ const QUESTION_BANK = {
     }
   ],
 
-  "Parallel Circuits": [
+  "Reference Designators & Wire Numbers": [
     {
       id: "par-201",
       difficulty: 2,
@@ -867,7 +867,7 @@ const QUESTION_BANK = {
     }
   ],
 
-  "Multimeter & Troubleshooting": [
+  "Diagram Conventions & Standards": [
     {
       id: "mtr-201",
       difficulty: 2,
@@ -928,7 +928,7 @@ const QUESTION_BANK = {
   // ==================== FINAL JEOPARDY ====================
 
   FINAL: {
-    cat: "Applied Circuit Troubleshooting",
+    cat: "Advanced Diagram Interpretation",
     difficulty: 5,
     timeLimit: 30,
     question: "A component does not work. A technician measures 28V at the component's positive terminal and 26V at its ground terminal (relative to airframe). The circuit breaker is NOT tripped. What is the most likely fault?",
